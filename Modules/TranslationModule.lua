@@ -1,6 +1,8 @@
---[[ 
-    Simplified Message Translator
---]]
+--[[
+    Copyright (c) 2026 IdkRandomUsernameok
+    Licensed under the PolyForm Strict License 1.0.0.
+    https://raw.githubusercontent.com/IdkRandomUsernameok/PublicModules/refs/heads/main/LICENSE.md
+]]
 
 local DefaultLanguage = "en"
 
